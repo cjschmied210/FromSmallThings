@@ -1,0 +1,66 @@
+[
+    {
+        "id": "q1",
+        "name": "Autumn Log Cabin",
+        "price": 245.00,
+        "image": "https://placehold.co/400x600/8B4513/fdfbf7?text=Autumn+Log+Cabin",
+        "stock": 1,
+        "description": "Hand-stitched log cabin pattern using vintage scrap fabrics in warm browns and burnt oranges."
+    },
+    {
+        "id": "q2",
+        "name": "Double Wedding Ring",
+        "price": 350.00,
+        "image": "https://placehold.co/600x400/A52A2A/fdfbf7?text=Double+Wedding+Ring",
+        "stock": 0,
+        "description": "A classic pattern featuring interlocking rings of floral scraps on a soft cream background."
+    },
+    {
+        "id": "q3",
+        "name": "Scrappy Nine-Patch",
+        "price": 180.00,
+        "image": "https://placehold.co/400x400/D2691E/fdfbf7?text=Scrappy+Nine-Patch",
+        "stock": 1,
+        "description": "A playful geometric arrangement of over 200 distinct fabric scraps."
+    },
+    {
+        "id": "q4",
+        "name": "Starry Night",
+        "price": 295.00,
+        "image": "https://placehold.co/400x550/2c2c2c/fdfbf7?text=Starry+Night",
+        "stock": 1,
+        "description": "Deep blues and golds come together in this intricate star pattern quilt."
+    },
+    {
+        "id": "q5",
+        "name": "Grandma's Flower Graden",
+        "price": 310.00,
+        "image": "https://placehold.co/500x500/CD5C5C/fdfbf7?text=Flower+Garden",
+        "stock": 1,
+        "description": "Thousands of hexagons hand-pieced to form a blooming garden of color."
+    },
+    {
+        "id": "q6",
+        "name": "Rustic Rails",
+        "price": 200.00,
+        "image": "https://placehold.co/400x300/8B0000/fdfbf7?text=Rustic+Rails",
+        "stock": 0,
+        "description": "Simple rail fence pattern perfect for a cabin or reading nook."
+    },
+    {
+        "id": "q7",
+        "name": "Crazy Quilt Sampler",
+        "price": 400.00,
+        "image": "https://placehold.co/350x500/556B2F/fdfbf7?text=Crazy+Quilt",
+        "stock": 1,
+        "description": "An artistic explosion of velvet, silk, and cotton scraps heavily embroidered."
+    },
+    {
+        "id": "q8",
+        "name": "Sunbonnet Sue",
+        "price": 220.00,
+        "image": "https://placehold.co/450x600/DAA520/fdfbf7?text=Sunbonnet+Sue",
+        "stock": 1,
+        "description": "Charming applique blocks depicting childhood nostalgia."
+    }
+]
